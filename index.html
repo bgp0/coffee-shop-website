@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Copper Cup — Coffee Shop</title>
+<meta name="description" content="Copper Cup is a fictional coffee shop demo website with an interactive menu and build-your-cup price calculator.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav container" aria-label="Main navigation">
+    <a class="brand" href="#top" aria-label="Copper Cup home">
+      <span class="brand-mark" aria-hidden="true">☕</span>
+      <span>Copper Cup</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#builder">Build your cup</a></li>
+      <li><a href="#story">Our story</a></li>
+      <li><a href="#visit">Visit us</a></li>
+      <li><a class="nav-cta" href="#builder">Order ahead</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero container">
+    <div class="hero-copy">
+      <span class="demo-label">Demo project</span>
+      <p class="eyebrow">Small-batch beans · Baked fresh daily</p>
+      <h1>Good coffee,<br><em>poured slowly.</em></h1>
+      <p class="lead">A warm corner for espresso, slow brews and morning pastries. Come for a quiet table, stay for a second cup.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#menu">See the menu</a>
+        <a class="btn btn-ghost" href="#builder">Build your cup</a>
+      </div>
+      <div class="hours-card" aria-label="Opening hours">
+        <strong>Opening hours</strong>
+        <span>Mon–Fri · 7:00–19:00</span>
+        <span>Sat–Sun · 8:00–18:00</span>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="sun"></div>
+      <div class="steam steam-one"></div>
+      <div class="steam steam-two"></div>
+      <div class="steam steam-three"></div>
+      <div class="cup">
+        <div class="coffee-surface"></div>
+        <div class="cup-band">Copper Cup</div>
+        <div class="cup-handle"></div>
+      </div>
+      <div class="saucer"></div>
+      <div class="bean bean-one"></div>
+      <div class="bean bean-two"></div>
+      <div class="bean bean-three"></div>
+      <div class="hero-badge">Est. 2019<br><small>Roasted in-house</small></div>
+    </div>
+  </section>
+
+  <section class="section container" id="menu">
+    <div class="section-head">
+      <p class="eyebrow">The menu</p>
+      <h2>Made to order, all day</h2>
+      <p>Pick a tab to explore espresso classics, slow brews and the bakery case.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Menu categories">
+      <button class="tab is-active" role="tab" id="tab-espresso" aria-selected="true" aria-controls="panel-espresso" data-tab="espresso">Espresso</button>
+      <button class="tab" role="tab" id="tab-brew" aria-selected="false" aria-controls="panel-brew" data-tab="brew" tabindex="-1">Brew Bar</button>
+      <button class="tab" role="tab" id="tab-bakery" aria-selected="false" aria-controls="panel-bakery" data-tab="bakery" tabindex="-1">Bakery</button>
+    </div>
+
+    <div class="tab-panel is-active" role="tabpanel" id="panel-espresso" aria-labelledby="tab-espresso">
+      <article class="menu-item"><div><h3>Espresso</h3><p>Double shot, rich crema, notes of dark chocolate.</p></div><span class="price">£3.00</span></article>
+      <article class="menu-item"><div><h3>Cappuccino</h3><p>Velvety steamed milk, cocoa dusting, classic thirds.</p></div><span class="price">£4.20</span></article>
+      <article class="menu-item"><div><h3>Copper Latte</h3><p>Our signature latte with a hint of caramelised sugar.</p></div><span class="price">£4.80</span></article>
+      <article class="menu-item"><div><h3>Flat White</h3><p>Double ristretto under silky micro-foam.</p></div><span class="price">£4.40</span></article>
+      <article class="menu-item"><div><h3>Mocha</h3><p>Espresso, drinking chocolate and whipped cream.</p></div><span class="price">£5.00</span></article>
+      <article class="menu-item"><div><h3>Americano</h3><p>Long, clean and bold — black or with a splash of milk.</p></div><span class="price">£3.60</span></article>
+    </div>
+
+    <div class="tab-panel" role="tabpanel" id="panel-brew" aria-labelledby="tab-brew" hidden>
+      <article class="menu-item"><div><h3>V60 Pour Over</h3><p>Single-origin of the week, brewed to order.</p></div><span class="price">£5.20</span></article>
+      <article class="menu-item"><div><h3>Chemex for Two</h3><p>A shared carafe, bright and tea-like.</p></div><span class="price">£8.50</span></article>
+      <article class="menu-item"><div><h3>Cold Brew</h3><p>18-hour steep, served over ice with orange peel.</p></div><span class="price">£4.60</span></article>
+      <article class="menu-item"><div><h3>Batch Filter</h3><p>Fresh every hour, free refill before 10am.</p></div><span class="price">£3.40</span></article>
+      <article class="menu-item"><div><h3>Matcha Latte</h3><p>Ceremonial-grade matcha whisked with oat milk.</p></div><span class="price">£5.00</span></article>
+      <article class="menu-item"><div><h3>Chai Latte</h3><p>House-spiced black tea with steamed milk.</p></div><span class="price">£4.60</span></article>
+    </div>
+
+    <div class="tab-panel" role="tabpanel" id="panel-bakery" aria-labelledby="tab-bakery" hidden>
+      <article class="menu-item"><div><h3>Butter Croissant</h3><p>Laminated over three days, baked at dawn.</p></div><span class="price">£3.80</span></article>
+      <article class="menu-item"><div><h3>Cinnamon Roll</h3><p>Brown-butter glaze and toasted pecans.</p></div><span class="price">£4.40</span></article>
+      <article class="menu-item"><div><h3>Banana Bread</h3><p>Thick slice, served warm with salted butter.</p></div><span class="price">£3.60</span></article>
+      <article class="menu-item"><div><h3>Blueberry Muffin</h3><p>Bursting berries, crumble top.</p></div><span class="price">£3.80</span></article>
+      <article class="menu-item"><div><h3>Almond Danish</h3><p>Frangipane, flaked almonds, apricot shine.</p></div><span class="price">£4.60</span></article>
+      <article class="menu-item"><div><h3>Sourdough Toast</h3><p>House loaf with jam or smashed avocado.</p></div><span class="price">£5.20</span></article>
+    </div>
+  </section>
+
+  <section class="section builder-section" id="builder">
+    <div class="container builder-grid">
+      <div>
+        <p class="eyebrow">Build your cup</p>
+        <h2>Your drink, your way</h2>
+        <p>Choose a drink, pick a size and add the extras. The price updates as you go — no surprises at the till.</p>
+        <ul class="ticks">
+          <li>Oat, almond and soy milk at no extra charge</li>
+          <li>Decaf available for every espresso drink</li>
+          <li>Bring a reusable cup and save 30p</li>
+        </ul>
+      </div>
+      <form class="builder-card" id="builder-form">
+        <label for="drink">Drink</label>
+        <select id="drink" name="drink">
+          <option value="3.00" data-name="Espresso">Espresso — £3.00</option>
+          <option value="4.20" data-name="Cappuccino">Cappuccino — £4.20</option>
+          <option value="4.80" data-name="Copper Latte" selected>Copper Latte — £4.80</option>
+          <option value="4.40" data-name="Flat White">Flat White — £4.40</option>
+          <option value="5.20" data-name="V60 Pour Over">V60 Pour Over — £5.20</option>
+          <option value="4.60" data-name="Cold Brew">Cold Brew — £4.60</option>
+        </select>
+
+        <fieldset>
+          <legend>Size</legend>
+          <label class="choice"><input type="radio" name="size" value="0" data-name="Regular" checked> Regular <span>+£0.00</span></label>
+          <label class="choice"><input type="radio" name="size" value="0.60" data-name="Large"> Large <span>+£0.60</span></label>
+          <label class="choice"><input type="radio" name="size" value="-0.40" data-name="Small"> Small <span>−£0.40</span></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Extras</legend>
+          <label class="choice"><input type="checkbox" name="extra" value="1.00" data-name="Extra shot"> Extra shot <span>+£1.00</span></label>
+          <label class="choice"><input type="checkbox" name="extra" value="0.50" data-name="Vanilla syrup"> Vanilla syrup <span>+£0.50</span></label>
+          <label class="choice"><input type="checkbox" name="extra" value="0.50" data-name="Caramel drizzle"> Caramel drizzle <span>+£0.50</span></label>
+          <label class="choice"><input type="checkbox" name="extra" value="0.80" data-name="Whipped cream"> Whipped cream <span>+£0.80</span></label>
+          <label class="choice"><input type="checkbox" name="extra" value="-0.30" data-name="Reusable cup discount"> Reusable cup <span>−£0.30</span></label>
+        </fieldset>
+
+        <div class="total-row" aria-live="polite">
+          <span id="summary">Copper Latte · Regular</span>
+          <strong id="total">£4.80</strong>
+        </div>
+        <button class="btn btn-primary btn-block" type="button" id="add-btn">Add to order</button>
+        <p class="builder-note" id="builder-note" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="section container" id="story">
+    <div class="section-head">
+      <p class="eyebrow">Our story</p>
+      <h2>A neighbourhood ritual since 2019</h2>
+      <p>Copper Cup began as a market stall with one grinder and a second-hand espresso machine. Today we roast in-house, bake every morning, and still learn regulars' orders by heart.</p>
+    </div>
+    <div class="values">
+      <article class="value-card"><span class="value-icon" aria-hidden="true">🌱</span><h3>Sourced fairly</h3><p>Direct-trade beans from small farms, with prices we publish on the wall.</p></article>
+      <article class="value-card"><span class="value-icon" aria-hidden="true">🔥</span><h3>Roasted in-house</h3><p>Small batches every Tuesday, so nothing sits around going stale.</p></article>
+      <article class="value-card"><span class="value-icon" aria-hidden="true">🤝</span><h3>Open to everyone</h3><p>Laptops welcome, dogs welcome, pay-it-forward board by the till.</p></article>
+    </div>
+    <div class="stats">
+      <div class="stat"><strong>6</strong><span>years pouring</span></div>
+      <div class="stat"><strong>14</strong><span>partner farms</span></div>
+      <div class="stat"><strong>40k+</strong><span>cups a year</span></div>
+      <div class="stat"><strong>4.9★</strong><span>regulars' rating</span></div>
+    </div>
+  </section>
+
+  <section class="section visit-section" id="visit">
+    <div class="container visit-grid">
+      <div>
+        <p class="eyebrow">Visit us</p>
+        <h2>Find your table</h2>
+        <address>
+          12 Roastery Lane<br>
+          Old Market Quarter<br>
+          Open Mon–Fri 7:00–19:00<br>
+          Sat–Sun 8:00–18:00
+        </address>
+        <p>Questions about beans, catering or a table for a group? Send us a message and we will reply within one working day.</p>
+      </div>
+      <form class="contact-card" id="contact-form" novalidate>
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" autocomplete="name" placeholder="Alex Morgan">
+        <p class="field-error" id="error-name"></p>
+
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="alex@example.com">
+        <p class="field-error" id="error-email"></p>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Hello! I would like to ask about…"></textarea>
+        <p class="field-error" id="error-message"></p>
+
+        <button class="btn btn-primary btn-block" type="submit">Send message</button>
+        <p class="form-success" id="form-success" role="status" hidden></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <strong>Copper Cup</strong>
+      <p>A fictional coffee shop, built as a front-end demo project.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#menu">Menu</a>
+      <a href="#builder">Build your cup</a>
+      <a href="#story">Our story</a>
+      <a href="#visit">Visit us</a>
+    </nav>
+    <p>© <span id="year"></span> Copper Cup · Demo project</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
